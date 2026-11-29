@@ -1,0 +1,27 @@
+Data Sources
+
+Wildfire:
+Very easy
+Access firms website https://firms.modaps.eosdis.nasa.gov/
+Select archive download https://firms.modaps.eosdis.nasa.gov/download/
+Log in (uni email)
+Create a request for whatever time and region we want
+Wait for the data to be emailed directly to us
+
+Weather:
+Access GES DISC website https://disc.gsfc.nasa.gov/
+Search for desired data
+Use the helpful filters to narrow down what we want
+Click 'data access'
+Select 'transform data'
+Pick file format, region, and fields
+Select 'get data'
+Gives a couple of options, use the python script and enter the job ID
+
+
+Client sources:
+Temp: GLDAS Catchment Land Surface Model L4 daily 0.25 x 0.25 degree GRACE-DA1 V2.2 (GLDAS_CLSM025_DA1_D 2.2)
+Rain: 
+Wind: MERRA-2 inst1_2d_lfo_Nx: 2d,1-Hourly,Instantaneous,Single-Level,Assimilation,Land Surface Forcings V5.12.4 (M2I1NXLFO 5.12.4)
+Humidity: 
+
